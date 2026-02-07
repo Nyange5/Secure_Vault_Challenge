@@ -1,0 +1,20 @@
+File Name: keys.txt
+Size (bytes): 35
+Last Modified: 2026-02-07 02:06:34.025267912 -0800
+Permissions: -rw-------
+-----------------
+File Name: logs.txt
+Size (bytes): 31
+Last Modified: 2026-02-07 02:06:34.025267912 -0800
+Permissions: -rw-r--r--
+-----------------
+File Name: secrets.txt
+Size (bytes): 52
+Last Modified: 2026-02-07 02:51:16.902418393 -0800
+Permissions: -rw-r-----
+-----------------
+File Name: vault_report.txt
+Size (bytes): 393
+Last Modified: 2026-02-07 03:34:28.021881773 -0800
+Permissions: -rw-r--r--
+-----------------
